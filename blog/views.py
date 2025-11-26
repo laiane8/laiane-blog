@@ -3,4 +3,4 @@ from .models import Post
 
 def post_list(request):
     Posts = Post.objects.all()
-    return render(request, 'blog/post_list.html' , {'post': post})
+    return render(request, 'blog/post_list.html' , {'posts': posts}),
